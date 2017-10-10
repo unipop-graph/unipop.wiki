@@ -16,8 +16,7 @@ we'll need to provide an index and if we want a type.
 So elements will look like:
 ```json
 {
-  "index": "my_elastic_index",
-  ...
+  "index": "my_elastic_index"
 }
 ```
 A vertex will look like:
