@@ -4,7 +4,7 @@ it can also be used to map non existing data in some cases (ie. in elasticsearch
 
 In order to read the mapping files we have what we call a "source provider" (ie. ElasticSourceProvider).
 
-####Mapping File
+#### Mapping File
 A mapping file looks generally like this:
 ```json
 {
@@ -15,7 +15,7 @@ A mapping file looks generally like this:
 ```
 source providers add specific information they require to the mapping file (ie. in elastic we require the cluster address).  
   
-####Mapping Elements  
+#### Mapping Elements  
 We mapp elements using what we call "Element Schemas".  
 We consider two things to be elements:
 1. Vertices
@@ -44,7 +44,7 @@ For edges it will look generally like this:
 }
 ```
 
-####Mapping Properties
+#### Mapping Properties
 We map properties using what we call "Properties Schemas".  
 You can map your properties in many different ways that will fit your data.
 The simplest two property schemas we have are:
