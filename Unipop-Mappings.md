@@ -43,6 +43,29 @@ For edges it will look generally like this:
   "inVertex": {}
 }
 ```
+Each vertex in your edge mapping can be mapped in two ways a referenced vertex or not,
+reference vertex means that the vertex is referring to a vertex from a different mapping while  
+non reference vertex means that all the information we have about the vertex is contained within  
+the edge data. You need to specify whether you vertex is referenced or not this is done by the "ref" property.
+
+```json
+{
+  "id": "an id",
+  "label": "a label",
+  "properties": {},
+  "outVertex": {
+    "ref": true,
+    "id": "@reference_id",
+    "label": "@reference_label"
+  },
+  "inVertex": {
+    "ref": false,
+    "id": "@vertex_id",
+    "label": "@vertex_label",
+    "properties":{}
+  }
+}
+```
 
 #### Mapping Properties
 We map properties using what we call "Properties Schemas".  
