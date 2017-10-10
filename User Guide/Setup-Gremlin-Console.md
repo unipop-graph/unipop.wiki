@@ -14,7 +14,7 @@ Then after restarting the console we can execute `:plugin use unipop` to enable 
 After we enable the plugin its pretty simple to start using Unipop, you simply open a new graph instance by executing  
 ```groovy
 conf = getConfiguration() // create any Apache configuration you prefer
-graph = UniGraph.open(conf)
+graph = UniGraph.open(conf) // the configuration should have a providers property pointing to your mapping folder
 g = graph.traversal()
 ```  
 
