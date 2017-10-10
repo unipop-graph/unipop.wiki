@@ -6,21 +6,21 @@ The coordinates for the modules are
     <groupId>com.github.unipop-graph</groupId>
     <artifactId>unipop-elastic</artifactId>
     <version>0.2.1</version>
-</dependency
+</dependency>
 ```  
 ```xml
 <dependency>
     <groupId>com.github.unipop-graph</groupId>
     <artifactId>unipop-jdbc</artifactId>
     <version>0.2.1</version>
-</dependency
+</dependency>
 ```  
 ```xml
 <dependency>
     <groupId>com.github.unipop-graph</groupId>
     <artifactId>unipop-rest</artifactId>
     <version>0.2.1</version>
-</dependency
+</dependency>
 ```  
 
 Then you can simply use it in your code by:
