@@ -5,4 +5,5 @@ User Guide
   * [Unipop Mappings](https://github.com/unipop-graph/unipop/wiki/Unipop-Mappings)
   * [Elastic Configuration](https://github.com/unipop-graph/unipop/wiki/Elastic-Configuration)
   * [JDBC Configuration](https://github.com/unipop-graph/unipop/wiki/JDBC-Configuration)
+  * [Rest Configuration](https://github.com/unipop-graph/unipop/wiki/Rest-Configuration)
   * [Mapping Properties](https://github.com/unipop-graph/unipop/wiki/Mapping-Properties)
