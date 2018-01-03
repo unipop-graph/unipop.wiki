@@ -1,4 +1,4 @@
-#Creating Element Schemas
+# Creating Element Schemas
 
 In order to create an element schema you have to implement the `ElementSchema` interface.  
 Which consists of:
