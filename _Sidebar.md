@@ -7,3 +7,7 @@ User Guide
   * [JDBC Configuration](https://github.com/unipop-graph/unipop/wiki/JDBC-Configuration)
   * [Rest Configuration](https://github.com/unipop-graph/unipop/wiki/Rest-Configuration)
   * [Mapping Properties](https://github.com/unipop-graph/unipop/wiki/Mapping-Properties)
+
+Developer Guide
+  * [Third Party Property Schemas](https://github.com/unipop-graph/unipop/wiki/Third-Party-Property-Schemas)
+  * [Creating Element Schemas](https://github.com/unipop-graph/unipop/wiki/Creating-Element-Schema)
