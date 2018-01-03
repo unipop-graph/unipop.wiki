@@ -1,4 +1,4 @@
-#Creating Third Party Property Schemas
+# Creating Third Party Property Schemas
 
 In order to create a PropertySchema you need to implement the `PropertySchema` interface.  
 Which consists:  
@@ -39,6 +39,6 @@ public interface PropertySchema {
 
 A simple example would be [FieldPropertySchema](https://github.com/unipop-graph/unipop/blob/master/unipop-core/src/org/unipop/schema/property/FieldPropertySchema.java).  
   
-###Loading Third party Property Schemas
+### Loading Third party Property Schemas
 In order to load your property schemas all you need to do is add `propertySchemas` property in your configuration as a  
 string array containing your builder classes canonical names.
