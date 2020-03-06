@@ -1,2 +1,0 @@
-Please help me to know how/where to add mapping folder and how/where to add schema.
-There is no detail documentation available for how to do mapping. Please clear between mapping folder and mapping files.
